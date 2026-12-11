@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'j3i117.h.filess.io';
-$db   = 'Contactos_firmblood';
-$user = 'Contactos_firmblood';
-$pass = 'cbbb7c464e0b3de907808fffa5d245bf99a214f5';
+$host = 'ld6ws5.h.filess.io';
+$db   = 'USFARMA_forgetyour';
+$user = 'USFARMA_forgetyour';
+$pass = 'db2e12811ae89ff99e04d3823672e99eaf1f1b93';
 
 $mensaje = '';
 $error   = '';
