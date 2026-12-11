@@ -1,9 +1,9 @@
 <?php
 // ---------- Configuración de la conexión ----------
-$host = 'ld6ws5.h.filess.io';
-$db   = 'USFARMA_forgetyour';
-$user = 'USFARMA_forgetyour';
-$pass = 'db2e12811ae89ff99e04d3823672e99eaf1f1b93';
+$host = 'ep-snowy-boat-b42wqa1o-pooler.c-6.us-east-2.aws.neon.tech';
+$db   = 'neondb';
+$user = 'neondb_owner';
+$pass = 'npg_YCR7GwIM3Web';
 
 $mensaje = '';
 $error   = '';
