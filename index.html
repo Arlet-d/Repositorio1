@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>US Farma · Tu farmacia de confianza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+</head>
+<body>
+  <div class="page">
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+    <div class="blob blob-4" aria-hidden="true"></div>
+
+    <div class="container">
+      <header class="navbar glass">
+        <a href="#inicio" class="logo">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="26" height="26" rx="8"></rect>
+            <path d="M16 9v14M9 16h14"></path>
+          </svg>
+          US Farma
+        </a>
+        <nav class="nav-links" aria-label="Principal">
+          <a href="#productos">Productos</a>
+          <a href="#servicio">Servicio</a>
+          <a href="#pedido" class="btn btn-primary">Hacer pedido</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="inicio" class="hero">
+          <div class="hero-text">
+            <span class="badge">Atención cercana · Productos de calidad</span>
+            <h1>Tu salud y bienestar, cerca de ti</h1>
+            <p>Medicamentos, cuidado personal y productos para toda la familia, con la orientación de nuestro equipo.</p>
+            <div class="hero-actions">
+              <a href="#productos" class="btn btn-primary btn-lg">
+                Ver catálogo
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </a>
+              <a href="#pedido" class="btn btn-glass btn-lg">Hacer un pedido</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card glass">
+              <svg width="230" height="290" viewBox="0 0 240 300" role="img" aria-label="Frasco de farmacia con cruz verde">
+                <rect x="70" y="14" width="100" height="40" rx="10" fill="#0f6b37"></rect>
+                <rect x="40" y="48" width="160" height="240" rx="26" fill="#ffffff" opacity="0.9"></rect>
+                <rect x="40" y="110" width="160" height="120" fill="#1b8a4b"></rect>
+                <path d="M120 135v70M85 170h70" stroke="#ffffff" stroke-width="18" stroke-linecap="round"></path>
+              </svg>
+              <div class="chip chip-top">Atención personalizada</div>
+              <div class="chip chip-bottom">Productos de calidad</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="productos" class="section">
+          <div class="section-header">
+            <h2>Productos destacados</h2>
+            <p>Una selección de lo que más buscan nuestros clientes.</p>
+          </div>
+          <div class="products" id="lista-productos"></div>
+          <p class="notice">Los precios son referenciales. Ante cualquier duda, consulta a tu médico o farmacéutico.</p>
+        </section>
+
+        <section id="servicio" class="section">
+          <div class="section-header">
+            <h2>Cómo te atendemos</h2>
+            <p>Un proceso simple para que tengas lo que necesitas.</p>
+          </div>
+          <div class="steps">
+            <div class="step glass"><span class="step-num">1</span><h3>Elige</h3><p>Busca tu producto en el catálogo.</p></div>
+            <div class="step glass"><span class="step-num">2</span><h3>Pide</h3><p>Déjanos tus datos en el formulario.</p></div>
+            <div class="step glass"><span class="step-num">3</span><h3>Confirmamos</h3><p>Te contactamos para confirmar disponibilidad.</p></div>
+            <div class="step glass"><span class="step-num">4</span><h3>Recoge</h3><p>Pasa por la farmacia por tu pedido.</p></div>
+          </div>
+        </section>
+
+        <section id="pedido" class="section">
+          <div class="order-card glass">
+            <div class="order-text">
+              <h2>¿Necesitas algo?</h2>
+              <p>Déjanos tus datos y te contactamos para preparar tu pedido.</p>
+            </div>
+            <form class="order-form" id="form-pedido">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+              <label for="telefono">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" placeholder="Tu número" required>
+              <label for="producto">Producto</label>
+              <select id="producto" name="producto" required></select>
+              <button type="submit" class="btn btn-primary">Enviar pedido</button>
+              <p class="form-msg" id="mensaje" role="status"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>© 2026 US Farma · Tu farmacia de confianza</span>
+        <span>Dirección y horarios: [COMPLETAR]</span>
+      </footer>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
